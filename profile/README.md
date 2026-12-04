@@ -1,157 +1,71 @@
-# Hi there, this is Ansvisor 👋
+# Ansvisor 👋
 
-Ansvisor is an **open-source AI Search Intelligence Platform** that helps brands understand, measure, and improve how they appear across AI answer engines.
+### Open-source AI Marketing Platform for AI Search
 
-Track AI visibility, prompts, citations, competitors, and AI-driven traffic across ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, Google AI Mode, Microsoft Copilot, Grok, and more.
+Use Ansvisor to win in ChatGPT, Gemini, Google AI Overviews and more.
 
-- ⭐ Explore our [main open-source project](https://github.com/ansvisor/ansvisor)
-- ☁️ Try [Ansvisor Cloud](https://www.ansvisor.com/)
-- 📖 Visit our [documentation](https://docs.ansvisor.com/)
-- 🛠️ [Self-host Ansvisor](https://github.com/ansvisor/ansvisor)
-- 🤝 [Contribute to Ansvisor](https://github.com/ansvisor/ansvisor)
+**Track your AI visibility → discover growth opportunities → take action → keep improving your results.**
 
----
+Ansvisor is the open-source AI search visibility and AI search optimization platform: AI search analytics, AI answer data and prompt volumes in one place, with agents that turn them into actions. An open-source alternative to Profound, Peec AI and Searchable.
 
-## From AI Search Data to Action
-
-AI Search is changing how people discover, evaluate, and choose brands.
-
-Ansvisor brings the signals you need to understand that journey into one open platform.
-
-### Monitor
-
-Track your brand's visibility across leading AI answer engines.
-
-### Understand
-
-Discover how AI systems answer your audience's questions, which sources they trust, how your competitors appear, and where your brand is missing.
-
-### Discover
-
-Find new prompt opportunities, citation gaps, content opportunities, competitor gaps, and pages that can be improved for AI Search.
-
-### Act
-
-Turn AI Search intelligence into clear actions for content, SEO, AEO, GEO, citations, brand visibility, and growth.
+⭐ [Star the main project](https://github.com/ansvisor/ansvisor) · ☁️ [Try Ansvisor Cloud](https://www.ansvisor.com/) · 💳 [Pricing](https://www.ansvisor.com/pricing) · 🧭 [All features](https://www.ansvisor.com/platform) · 💻 [Run it locally](https://github.com/ansvisor/ansvisor#quick-start) · 📖 [Docs](https://docs.ansvisor.com/)
 
 ---
 
-## What You Can Do With Ansvisor
+## The loop
 
-🔎 **Answer Engine Insights**<br>
-Understand how AI systems research, retrieve, cite, and answer questions related to your market.
+### 1. Track your AI visibility
 
-💬 **Prompt Monitoring**<br>
-Track the prompts your audience uses and measure your visibility across AI answer engines.
+[Prompt monitoring with prompt volumes](https://www.ansvisor.com/features/prompt-monitoring-volumes) runs the questions your customers ask on every AI platform, every day. See LLM visibility, brand AI mentions, [citations](https://www.ansvisor.com/features/citations-monitoring) and your position in each answer.
 
-🔀 **Query Fan-Out**<br>
-Discover the subqueries and supporting searches AI systems may use before generating an answer.
+### 2. Discover growth opportunities
 
-🔗 **Citation Monitoring**<br>
-See which URLs, domains, competitors, and third-party sources AI systems cite.
+Answer engine insights show how AI systems research and answer your market: the query fan-out they run, the sources they trust, and where [competitors](https://www.ansvisor.com/features/competitor-tracking-benchmarking) win and you are missing.
 
-📊 **AI Traffic Analytics**<br>
-Connect visibility with the traffic reaching your website from AI platforms.
+### 3. Take action
 
-🏆 **Competitor Intelligence**<br>
-Compare mentions, citations, visibility, sources, and opportunities against your competitors.
+The [Action Center](https://www.ansvisor.com/features/ai-search-actions-kpis-action-center) turns your AI search strategy into a short list of prioritized actions. The [Content Agent](https://www.ansvisor.com/features/agentic-content-editor) drafts and fixes pages for AEO and AI SEO.
 
-📝 **Content Intelligence**<br>
-Discover content gaps and optimization opportunities based on real AI Search behavior.
+### 4. Keep improving your results
 
-🛍️ **AI Shopping Analytics**<br>
-Understand how products and brands appear across AI-powered shopping and discovery experiences.
-
-🔍 **AI Visibility Site Audit**<br>
-Audit the technical and content signals that can influence AI discoverability and visibility.
-
-🤖 **AI Agents & Actions**<br>
-Turn signals and opportunities into actionable workflows for improving AI Search performance.
+[AI Traffic Analytics](https://www.ansvisor.com/features/ai-traffic-analytics) connects AI answers with visits, conversions and revenue, and History measures what each finished action did.
 
 ---
 
-## Built for the Major AI Answer Engines
+## AI visibility trackers
 
-Ansvisor helps you monitor and understand brand visibility across:
-
-- ChatGPT
-- Google AI Overviews
-- Google AI Mode
-- Gemini
-- Claude
-- Perplexity
-- Microsoft Copilot
-- Grok
-- ChatGPT Shopping
-
----
-
-## Open Source & Cloud Ready
-
-We believe companies shouldn't need another black box to understand a black box.
-
-That's why we're building Ansvisor as openly as possible.
-
-You can:
-
-- Inspect the code
-- Understand how the platform works
-- Self-host Ansvisor
-- Contribute to the project
-- Build on top of it
-- Or use Ansvisor Cloud without managing infrastructure
-
-Our goal is to make AI Search intelligence more **transparent, measurable, actionable, and accessible**.
+- [ChatGPT AI Visibility Tracker](https://www.ansvisor.com/features/chatgpt-visibility-tracker)
+- [ChatGPT AI Shopping Tracker](https://www.ansvisor.com/features/ai-shopping-analytics)
+- [Google AI Overviews Rank Tracker](https://www.ansvisor.com/features/google-ai-overviews-rank-tracker)
+- [Google AI Mode Rank Tracker](https://www.ansvisor.com/features/google-ai-mode-visibility-tracker)
+- [Gemini AI Visibility Tracker](https://www.ansvisor.com/features/gemini-visibility-tracker)
+- [Claude AI Visibility Tracker](https://www.ansvisor.com/features/claude-ai-visibility-tracker)
+- [Grok AI Visibility Tracker](https://www.ansvisor.com/features/grok-visibility-tracker)
+- [Perplexity AI Visibility Tracker](https://www.ansvisor.com/features/perplexity-visibility-tracker)
+- [Microsoft Copilot AI Visibility Tracker](https://www.ansvisor.com/features/microsoft-copilot-visibility-tracker)
+- [Bing AI Mode Visibility Tracker](https://www.ansvisor.com/features/bing-ai-mode-visibility-tracker)
+- [Meta AI Visibility Tracker](https://www.ansvisor.com/features/meta-ai-visibility-tracker)
+- [Naver AI Visibility Tracker](https://www.ansvisor.com/features/naver-ai-visibility-tracker)
+- [ERNIE AI Visibility Tracker](https://www.ansvisor.com/features/ernie-visibility-tracker)
+- [DeepSeek AI Visibility Tracker](https://www.ansvisor.com/features/deepseek-visibility-tracker) (Soon)
 
 ---
 
-## Use Ansvisor Your Way
+## Use Ansvisor your way
 
-### ☁️ Ansvisor Cloud
-
-The fastest way to get started without managing infrastructure.
-
-👉 [Start with Ansvisor Cloud](https://www.ansvisor.com/)
-
-### 🛠️ Self-Hosted
-
-Run Ansvisor on your own infrastructure and maintain control over your deployment.
-
-👉 [View the repository and self-hosting instructions](https://github.com/ansvisor/ansvisor)
-
-### 📖 Documentation
-
-Explore setup guides, product documentation, integrations, and technical resources.
-
-👉 [Read the documentation](https://docs.ansvisor.com/)
+- ☁️ **Ansvisor Cloud:** the fastest start, no infrastructure. [Compare plans →](https://www.ansvisor.com/pricing)
+- 💻 **Try it locally:** one command with demo data. [Quick start →](https://github.com/ansvisor/ansvisor#quick-start)
+- 🛠️ **Self-host:** run it on your own servers. [Self-hosting guide →](https://docs.ansvisor.com/)
 
 ---
 
-## Built in the Open
+## Built in the open
 
-Ansvisor is developed together with our open-source community.
+Developers, marketers, SEO, AEO and GEO practitioners, researchers and founders are all welcome. Star the repository, report issues, suggest features, open pull requests or share feedback in [Discussions](https://github.com/ansvisor/ansvisor/discussions).
 
-Whether you're a developer, marketer, SEO/AEO/GEO practitioner, researcher, founder, or simply interested in the future of AI Search, you're welcome to contribute.
+## Our mission
 
-You can help by:
-
-- ⭐ Starring the repository
-- 🐛 Reporting issues
-- 💡 Suggesting features
-- 🔧 Opening pull requests
-- 🧪 Testing new releases
-- 📚 Improving documentation
-- 💬 Sharing feedback
-
-👉 [Explore Ansvisor on GitHub](https://github.com/ansvisor/ansvisor)
-
----
-
-## Our Mission
-
-### Building the Open Future of AI Search.
-
-AI Search shouldn't be another ecosystem where companies have to rely entirely on opaque tools, unexplained scores, and assumptions.
+### Building the open future of AI search.
 
 We believe in:
 
@@ -161,10 +75,8 @@ _Transparency over black boxes._<br>
 _Outcomes over vanity metrics._<br>
 _Collaboration over closed innovation._
 
-We're building Ansvisor to help companies understand how they appear inside an AI-generated answer — and turn that intelligence into action.
-
 ---
 
-⭐ **Star [Ansvisor](https://github.com/ansvisor/ansvisor) if you want to follow the project.**
+⭐ **Star [Ansvisor](https://github.com/ansvisor/ansvisor) to follow the project.**
 
-🌐 [Website](https://www.ansvisor.com/) · 📖 [Documentation](https://docs.ansvisor.com/) · 💻 [GitHub](https://github.com/ansvisor/ansvisor)
+🌐 [Website](https://www.ansvisor.com/) · 💳 [Pricing](https://www.ansvisor.com/pricing) · 📖 [Docs](https://docs.ansvisor.com/) · 💻 [GitHub](https://github.com/ansvisor/ansvisor)
