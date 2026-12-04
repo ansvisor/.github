@@ -1,6 +1,8 @@
 # Ansvisor 👋
 
-### Open-source AI Marketing Platform for AI Search: win in ChatGPT, Gemini, Google AI Overviews and more
+### Open-source AI Marketing Platform for AI Search
+
+Use Ansvisor to win in ChatGPT, Gemini, Google AI Overviews and more.
 
 **Track your AI visibility → discover growth opportunities → take action → keep improving your results.**
 
