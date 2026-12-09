@@ -1,7 +1,6 @@
 # Hi there, this is Ansvisor 👋
 
-Ansvisor is an **open-source AI Search Intelligence Platform** that helps brands understand, measure, and improve how they appear across AI answer engines.
-
+Ansvisor is an open-source AI Marketing Platform that helps brands understand, measure, and improve how they appear across AI answer engines.
 Track AI visibility, prompts, citations, competitors, and AI-driven traffic across ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, Google AI Mode, Microsoft Copilot, Grok, and more.
 
 - ⭐ Explore our [main open-source project](https://github.com/ansvisor/ansvisor)
